@@ -22,7 +22,9 @@ The goal is simple: prompts that are easy to reuse, with enough detail about sub
 | [prompts-products.md](prompts-products.md) | Product, e-commerce and still-life prompts |
 | [prompts-posters.md](prompts-posters.md) | Posters, covers and typography-led layouts |
 | [prompts-edits.md](prompts-edits.md) | Photo editing and multi-image recipes |
-| [prompts.json](prompts.json) | The same prompts in a machine-readable format |
+| [prompts.json](prompts.json) | A smaller machine-readable set |
+| [prompts-gallery.md](prompts-gallery.md) | All 75 prompts with example images, copy blocks and Use links |
+| [prompts-full.json](prompts-full.json) | All 75 prompts with image URLs, machine-readable |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to add a prompt |
 
 ## How to use a prompt
