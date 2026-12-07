@@ -1,0 +1,134 @@
+[
+  {
+    "id": "portrait-01",
+    "category": "portrait",
+    "title": "Editorial studio portrait",
+    "prompt": "Editorial portrait of a ceramic artist in a sunlit studio, 85mm lens, soft window light, muted earth tones, shallow depth of field."
+  },
+  {
+    "id": "portrait-02",
+    "category": "portrait",
+    "title": "Character sheet",
+    "prompt": "Cinematic character sheet for a desert explorer, front and three-quarter views, neutral background, consistent costume details, even studio light."
+  },
+  {
+    "id": "portrait-03",
+    "category": "portrait",
+    "title": "Clean business headshot",
+    "prompt": "Studio headshot with a deep teal backdrop, soft key light, natural skin texture, subtle rim light, business portrait."
+  },
+  {
+    "id": "portrait-04",
+    "category": "portrait",
+    "title": "Street fashion lookbook",
+    "prompt": "Full-body fashion lookbook shot on a quiet city street, overcast light, 35mm lens, realistic fabric folds, muted color grade."
+  },
+  {
+    "id": "portrait-05",
+    "category": "portrait",
+    "title": "Environmental portrait",
+    "prompt": "Environmental portrait of a watchmaker at a wooden workbench, warm task lamp, hands in focus, shallow depth of field, documentary style."
+  },
+  {
+    "id": "product-01",
+    "category": "product",
+    "title": "Matte travel mug",
+    "prompt": "Minimal product photo of a matte black travel mug on warm concrete, soft shadow, top-left window light, clean composition, 50mm lens."
+  },
+  {
+    "id": "product-02",
+    "category": "product",
+    "title": "Skincare bottle",
+    "prompt": "Skincare bottle on a wet stone surface with fresh eucalyptus leaves, morning light, dewy highlights, editorial styling, shallow depth of field."
+  },
+  {
+    "id": "product-03",
+    "category": "product",
+    "title": "Desk flat lay",
+    "prompt": "Flat lay of a compact camera, notebook and coffee on a linen surface, overhead view, natural daylight, calm neutral palette."
+  },
+  {
+    "id": "product-04",
+    "category": "product",
+    "title": "Premium desk lamp",
+    "prompt": "Hero image for a desk lamp: dark walnut desk, warm pool of light, dark background, premium catalogue look, subtle reflections."
+  },
+  {
+    "id": "product-05",
+    "category": "product",
+    "title": "Sneaker on seamless background",
+    "prompt": "Single sneaker floating against a seamless light gray background, soft studio light, crisp shadow, three-quarter angle, e-commerce ready."
+  },
+  {
+    "id": "poster-01",
+    "category": "poster",
+    "title": "Jazz festival poster",
+    "prompt": "Minimal jazz festival poster, bold condensed headline, cream paper, deep red accent, generous margins, mid-century print texture."
+  },
+  {
+    "id": "poster-02",
+    "category": "poster",
+    "title": "Short story collection cover",
+    "prompt": "Book cover for a short story collection, muted blue palette, serif title, subtle paper grain, quiet literary mood, plenty of negative space."
+  },
+  {
+    "id": "poster-03",
+    "category": "poster",
+    "title": "Product launch card",
+    "prompt": "Product launch announcement card with the headline \"Now in 4K\", clean sans-serif type, soft gradient background, centered composition."
+  },
+  {
+    "id": "poster-04",
+    "category": "poster",
+    "title": "Film poster",
+    "prompt": "Independent film poster, night road through pine forest, single headlight beam, condensed title type, cool teal and amber grade."
+  },
+  {
+    "id": "edit-01",
+    "category": "edit",
+    "title": "Replace the background",
+    "prompt": "Keep the subject, pose and lighting. Replace only the background with a quiet beach at sunset, matching the existing light direction and shadows."
+  },
+  {
+    "id": "edit-02",
+    "category": "edit",
+    "title": "Remove an object",
+    "prompt": "Remove the trash bin on the left and rebuild the pavement behind it. Keep the rest of the street, people and lighting unchanged."
+  },
+  {
+    "id": "edit-03",
+    "category": "edit",
+    "title": "Change text on a sign",
+    "prompt": "Replace the sign text with \"OPEN\", keep the same perspective, font weight and lighting. Do not change the wall or the surrounding objects."
+  },
+  {
+    "id": "edit-04",
+    "category": "edit",
+    "title": "Combine two photos",
+    "prompt": "Put the person from photo 1 into the room from photo 2. Match the light direction, color temperature, shadow softness and scale."
+  },
+  {
+    "id": "edit-05",
+    "category": "edit",
+    "title": "Restyle as illustration",
+    "prompt": "Turn this photo into a soft watercolor illustration while keeping the composition, poses and recognizable details."
+  },
+  {
+    "id": "edit-06",
+    "category": "edit",
+    "title": "Change the time of day",
+    "prompt": "Keep the architecture and framing. Change the scene to blue hour with warm interior lights, wet pavement and soft reflections."
+  },
+  {
+    "id": "edit-07",
+    "category": "edit",
+    "title": "Fix a small detail",
+    "prompt": "Keep everything the same, but correct the hand on the left so the fingers are natural and the wrist aligns with the arm."
+  },
+  {
+    "id": "edit-08",
+    "category": "edit",
+    "title": "Product color variant",
+    "prompt": "Keep the product, angle and lighting. Change only the body color to deep forest green, preserving the material texture and reflections."
+  }
+]
