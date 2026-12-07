@@ -14,6 +14,55 @@ The goal is simple: prompts that are easy to reuse, with enough detail about sub
 - **Free starter credits**: try the workflow before committing.
 - **No visible watermark** on generated images.
 
+## Gallery
+
+<table>
+<tr>
+<td align="center"><a href="prompts-gallery.md#alpine-meadow-at-sunrise"><img src="https://banana3.pro/prompts/alpine-meadow-sunrise.webp" width="260" alt="Alpine meadow at sunrise"></a></td>
+<td align="center"><a href="prompts-gallery.md#head-chef-kitchen-portrait"><img src="https://banana3.pro/prompts/head-chef-kitchen-portrait.webp" width="260" alt="Head chef kitchen portrait"></a></td>
+<td align="center"><a href="prompts-gallery.md#amber-perfume-bottle-in-desert-light"><img src="https://banana3.pro/prompts/amber-perfume-desert-light.webp" width="260" alt="Amber perfume bottle in desert light"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="prompts-gallery.md#design-magazine-cover"><img src="https://banana3.pro/prompts/design-magazine-cover.webp" width="260" alt="Design magazine cover"></a></td>
+<td align="center"><a href="prompts-gallery.md#lighthouse-novel-book-cover"><img src="https://banana3.pro/prompts/lighthouse-novel-book-cover.webp" width="260" alt="Lighthouse novel book cover"></a></td>
+<td align="center"><a href="prompts-gallery.md#glossy-3d-icon-set"><img src="https://banana3.pro/prompts/glossy-3d-icon-set.webp" width="260" alt="Glossy 3D icon set"></a></td>
+</tr>
+</table>
+
+All 75 examples, with copy-ready prompts and **Use this prompt** links, are in [prompts-gallery.md](prompts-gallery.md).
+
+## Featured prompts
+
+### Alpine meadow at sunrise
+
+![Alpine meadow at sunrise](https://banana3.pro/prompts/alpine-meadow-sunrise.webp)
+
+~~~text
+Wide landscape photograph for a travel magazine spread. Jagged limestone peaks rise above a high alpine meadow at first light, and a winding gravel trail leads the eye from wildflowers in the foreground toward the mountains, with low mist pooling in the valley below. Shot from a low vantage point on a full-frame camera at 24mm, soft pink and gold sunrise light grazing the rock faces. Crisp detail from front to back, natural color without oversaturation.
+~~~
+
+[Use this prompt →](https://banana3.pro/#tool) · [More like this](prompts-gallery.md)
+
+### Amber perfume bottle in desert light
+
+![Amber perfume bottle in desert light](https://banana3.pro/prompts/amber-perfume-desert-light.webp)
+
+~~~text
+Fragrance campaign still life of a heavy faceted glass perfume bottle filled with amber liquid, with a smooth stone-colored cap and a plain label-free surface. It stands on a rippled sand dune sculpture in a studio, with warm late-sun light coming in low from the side so the glass throws a glowing golden caustic shadow across the sand. Minimal, warm and luxurious, crisp edges on the glass, no text, no logos.
+~~~
+
+[Use this prompt →](https://banana3.pro/#tool) · [More like this](prompts-gallery.md)
+
+### Design magazine cover
+
+![Design magazine cover](https://banana3.pro/prompts/design-magazine-cover.webp)
+
+~~~text
+Cover of a fictional design magazine, flat and straight on. The masthead runs across the top in huge bold sans-serif letters reading "FORMA". The cover image is a sculptural terracotta lounge chair on a sand-colored set, lit by hard sunlight that throws a long graphic shadow. One coverline in the lower left reads "THE NEW CRAFT ISSUE", and a small label in the top right corner reads "NO. 12". No barcode and no other text.
+~~~
+
+[Use this prompt →](https://banana3.pro/#tool) · [More like this](prompts-gallery.md)
+
 ## Repository contents
 
 | File | What is inside |
