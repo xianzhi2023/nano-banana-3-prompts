@@ -1,52 +1,60 @@
 # Nano Banana 3 Prompt Examples
 
-A small, curated collection of prompts and editing recipes for [Nano Banana 3](https://banana3.pro/), a browser-based AI image generator and photo editor.
+A curated, practical collection of prompts and editing recipes for [Nano Banana 3](https://banana3.pro/), a browser-based AI image generator and photo editor.
 
-## What it does
+The goal is simple: prompts that are easy to reuse, with enough detail about subject, framing, light and style to produce consistent results. Every example is written to be edited, not copied blindly.
 
-- Text-to-image: describe a scene and generate an image from the prompt.
-- Prompt-based editing: upload a photo and describe the change you want.
-- Readable text inside images, including replacements and corrections.
-- Combine several reference photos into one composition.
-- Export results at up to 4K.
-- Free starter credits; no visible watermark on generated images.
+## What Nano Banana 3 does
 
-## Portrait and character prompts
+- **Text-to-image**: describe a scene and generate an image from the prompt.
+- **Prompt-based editing**: upload a photo and describe the change you want, without masks.
+- **Readable text**: add, replace or correct text inside an image.
+- **Multi-photo composition**: combine several references into one scene.
+- **4K export**: output high-resolution results for print and web.
+- **Free starter credits**: try the workflow before committing.
+- **No visible watermark** on generated images.
 
-1. Editorial portrait of a ceramic artist in a sunlit studio, 85mm lens, soft window light, muted earth tones, shallow depth of field.
-2. Cinematic character sheet for a desert explorer, front and three-quarter views, neutral background, consistent costume details.
-3. Studio headshot with a deep teal backdrop, soft key light, natural skin texture, business portrait.
-4. Full-body fashion lookbook shot on a quiet city street, overcast light, 35mm lens, realistic fabric folds.
+## Repository contents
 
-## Product and e-commerce prompts
+| File | What is inside |
+|---|---|
+| [prompts-portraits.md](prompts-portraits.md) | Portrait, character and fashion prompts |
+| [prompts-products.md](prompts-products.md) | Product, e-commerce and still-life prompts |
+| [prompts-posters.md](prompts-posters.md) | Posters, covers and typography-led layouts |
+| [prompts-edits.md](prompts-edits.md) | Photo editing and multi-image recipes |
+| [prompts.json](prompts.json) | The same prompts in a machine-readable format |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to add a prompt |
 
-1. Minimal product photo of a matte black travel mug on warm concrete, soft shadow, top-left window light, clean composition.
-2. Skincare bottle on a wet stone surface with fresh eucalyptus leaves, morning light, dewy highlights, editorial styling.
-3. Flat lay of a compact camera, notebook and coffee on a linen surface, overhead view, natural daylight.
-4. Hero image for a desk lamp: dark walnut desk, warm pool of light, dark background, premium catalogue look.
+## How to use a prompt
 
-## Posters and typography
+1. Start with the subject and what it is doing.
+2. Add framing and camera language (wide shot, 85mm, overhead, close-up).
+3. Describe the light (soft window light, overcast, hard flash, golden hour).
+4. Name the style or material (editorial, matte, film grain, watercolor).
+5. Add constraints: what must stay the same, aspect ratio, text to render.
 
-1. Minimal jazz festival poster, bold condensed headline, cream paper, deep red accent, generous margins.
-2. Book cover for a short story collection, muted blue palette, serif title, subtle paper grain.
-3. Product launch announcement card with the headline "Now in 4K", clean sans-serif type, soft gradient background.
+Example:
 
-## Photo editing recipes
+> Editorial portrait of a ceramic artist in a sunlit studio, 85mm lens, soft window light, muted earth tones, shallow depth of field.
 
-- Replace the background: "Keep the subject and lighting, replace the background with a quiet beach at sunset."
-- Remove an object: "Remove the trash bin on the left and rebuild the pavement behind it."
-- Change text: "Replace the sign text with OPEN, keep the same perspective and lighting."
-- Combine photos: "Put the person from photo 1 into the room from photo 2, match the light direction and shadows."
-- Restyle: "Turn this photo into a soft watercolor illustration while keeping the composition."
+For edits, always include both sides:
 
-## Tips
+> Keep the subject, pose and lighting. Replace only the background with a quiet beach at sunset.
 
-- Describe the subject, framing, light and style in that order.
-- For edits, say what must stay the same as well as what should change.
-- Use references for consistency across a set of images.
-- Check hands, text and fine edges, then make one targeted correction at a time.
+## Tips that make a visible difference
+
+- Put the most important instruction first.
+- For text rendering, quote the exact words and describe the font weight.
+- For product shots, specify the surface, shadow and camera angle.
+- For consistency across a set, reuse the same light and lens description.
+- Make one targeted correction at a time instead of rewriting the whole prompt.
+- Check hands, text and fine edges before exporting.
 
 ## Links
 
 - Try Nano Banana 3: https://banana3.pro/
-- This repository is a community prompt collection and is not an official product repository.
+- This is a community prompt collection. It is not an official product repository, and prompts are provided as examples rather than guarantees of a specific result.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
